@@ -1,4 +1,4 @@
-## Note: That the abr_speech repo isn't available here, please ask if you'd like it. This is to demonstrate a typical workflow
+## Note: That the abr_speech repo is not available here. This is to demonstrate a typical workflow
 
 This notebook is designed to provide an illustration of the steps required to go from a high-level deep network for speech recognition to a low-level neuromorphic implementation of this network. We'll specifically focus on the example keyword spotting, or the task of identifying a specific target word (in this case "aloha") from a speech signal.
 
