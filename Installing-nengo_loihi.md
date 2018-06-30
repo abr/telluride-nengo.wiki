@@ -6,33 +6,77 @@ If you are just going to be running your model in simulation, you
 can perform these same steps on your local machine, and omit the
 NxSDK installation step at the end.
 
-If you will be connecting to a Loihi board,
-you must use a Python version after 3.5.2 and before 3.6.0.
+## Step 1: clone the `nengo-loihi` repository
 
-1. If you don't already have Anaconda installed, follow the 
-   [installation instructions](https://conda.io/docs/user-guide/install/index.html).
+1. Ensure that you have `git`, `ssh`,
+   and the `nengoloihi`/`nengoloihi.pub` SSH key pair.
+   If you do not have the key pair,
+   talk to Chris or Terry to get it.
 
-2. Create a new conda environment.
+2. Install the SSH key.
+
+   a. If you do not have a `~/.ssh/id_rsa` file:
+
+      ```bash
+      mkdir -p ~/.ssh
+      mv nengoloihi ~/.ssh/id_rsa
+      mv nengoloihi.pub ~/.ssh/id_rsa.pub
+      ```
+
+   b. If you already have a `~/.ssh/id_rsa` file:
+
+      ```bash
+      eval $(ssh-agent -s)
+      ssh-add nengoloihi
+      ssh-add -l # The nengo-loihi key should be listed
+      ```
+3. Clone the repository:
+
+   ```bash
+   git clone ssh://git@gl.appliedbrainresearch.com:36563/abr/nengo-loihi.git
+   ```
+
+   If you've set up the SSH key correctly,
+   `git` should not prompt you for a password.
+
+## Step 2: set up a `conda` environment
+
+1. If you don't already have conda installed,
+   [install it](https://conda.io/docs/user-guide/install/index.html).
+
+2. Create a new `conda` environment.
+
    ```bash
    conda create --name loihi python=3.5.5
    ```
 
+   If you will be connecting to a Loihi board,
+   you must use a Python version after 3.5.2 and before 3.6.0.
+   We recommend 3.5.5.
+
 3. Activate your new environment.
+
    ```bash
    source activate loihi
    ```
+
    Sometimes when creating the environment,
    you will start in that environment,
    but the path will not be updated correctly.
-   Before continuing, please ensure that
-   `which pip` shows the `pip` associated with
-   your virtual environment.
+   Before continuing to the next step,
+   please ensure that `which pip` shows
+   the `pip` associated with your `conda` environment.
    
 4. Install `nengo_loihi`.
+
    ```bash
-   git clone ssh://git@gl.appliedbrainresearch.com:36563/abr/nengo-loihi.git
-   pip install -e nengo-loihi-compiled
+   cd nengo-loihi # This is the cloned repository from step 1
+   pip install -e .
    ```
+
+   Make sure to include the `.` in the `pip` command above.
+
+## Step 3: install NxSDK
 
 5. If you want to connect to a Loihi board, you will need to install 
    NxSDK, following [these instructions](installing-nxsdk).
