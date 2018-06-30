@@ -1,3 +1,5 @@
+## Note: That the abr_speech repo isn't available here, please ask if you'd like it. This is to demonstrate a typical workflow
+
 This notebook is designed to provide an illustration of the steps required to go from a high-level deep network for speech recognition to a low-level neuromorphic implementation of this network. We'll specifically focus on the example keyword spotting, or the task of identifying a specific target word (in this case "aloha") from a speech signal.
 
 The general workflow we'll use can be broken down into four basic steps: (1) load a dataset of audio/text pairs, (2) use a TensorFlow model to learn alignments between windows of audio and specific text characters, (3) use these alignments as data to train a spiking Nengo DL model, and (4) save the parameters of this Nengo DL model to load onto a neuromorphic chip (e.g., Loihi).
