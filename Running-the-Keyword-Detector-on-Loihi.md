@@ -13,4 +13,4 @@ Make sure the loihi driver is running and you can connect to the chip. Then,
 ```bash
 python speech_demo.py
 ```
-For more information on how to set up the model and train it, [see here](???).
+For more information on how to set up the model and train it, [see here](https://github.com/abr/telluride-nengo/wiki/Building-a-Neuromorphic-Keyword-Detector).
