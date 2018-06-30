@@ -1,1 +1,1 @@
-Welcome to the telluride-nengo wiki!
+Welcome to the telluride-nengo wiki for Loihi!
