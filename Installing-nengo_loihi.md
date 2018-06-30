@@ -76,7 +76,59 @@ NxSDK installation step at the end.
 
    Make sure to include the `.` in the `pip` command above.
 
-## Step 3: install NxSDK
+## Step 3: install `NxSDK`
 
-5. If you want to connect to a Loihi board, you will need to install 
-   NxSDK, following [these instructions](installing-nxsdk).
+`NxSDK` is Intel's Python SDK for Loihi.
+If you want to run Nengo models of real Loihi hardware,
+you will need to install `NxSDK`.
+
+1. Clone the latest version of the repo:
+
+   ```bash
+   TODO: How to clone NxSDK?
+   cd NxSDK
+   ```
+
+2. Check out the `0.5` tag,
+   which is the most recent release.
+
+   ```bash
+   git checkout 0.5
+   ```
+
+3. Add a `setup.py` file.
+   You can run:
+
+   ```bash
+   cat > setup.py << 'EOL'
+   import sys
+   from setuptools import setup
+
+   if not ((3, 5, 2) <= sys.version_info[:3] < (3, 6, 0)):
+       pyversion = ".".join("%d" % v for v in sys.version_info[:3])
+       raise EnvironmentError(
+           "NxSDK has .pyc files that only work on Python 3.5.2 through 3.5.5. "
+           "You are running version %s." % pyversion)
+
+   setup(
+       name='nxsdk',
+       version='0.5.0',
+       install_requires=[
+           "numpy",
+           "pandas",
+           "matplotlib",
+           "teamcity-messages",
+           "rpyc<4",
+       ]
+   )
+   EOL
+   ```
+
+   or paste the text above (excluding the first and last lines)
+   into an editor and save as `setup.py`.
+
+4. Install `nxsdk`
+
+   ```bash
+   pip install -e .
+   ```
