@@ -3,7 +3,7 @@ This notebook is designed to provide an illustration of the steps required to go
 The general workflow we'll use can be broken down into four basic steps: (1) load a dataset of audio/text pairs, (2) use a TensorFlow model to learn alignments between windows of audio and specific text characters, (3) use these alignments as data to train a spiking Nengo DL model, and (4) save the parameters of this Nengo DL model to load onto a neuromorphic chip (e.g., Loihi).
 
 ## 1. Load the data
-To start, we'll load up a dataset of audio/text pairs that constitute a mix of positive examples of the target phrase and negative examples of other phrases. Note that you'll need to have downloaded a pickle file containing the dataset by following the instructions in the abr_speech README file. (in brief, just run python download.py from within the /scripts directory of the abr_speech repo).
+To start, we'll load up a dataset of audio/text pairs that constitute a mix of positive examples of the target phrase and negative examples of other phrases. Note that you'll need to have downloaded a pickle file containing the dataset by following the instructions in the abr_speech README file. (in brief, just run `python download.py` from within the /scripts directory of the abr_speech repo).
 
 We can print some basic info about the contents of the dataset:
 ```python
@@ -23,7 +23,7 @@ print('Testing Items: %d' % len(dataset.test_data))
 print('Training Items: %d' % len(dataset.train_data))
 ```
 ## 2. Train a TensorFlow alignment model
-Now, we can train up a Tensorflow model that aligns windows of the audio signal with specific cahracters (e.g., "a", "o", etc.). This is relatively straightfoward, though to get a good model, it is advisable to monitor performance and possibly do additional training until the loss is acceptably low. (Just pass resume=True to tf_model.train(...) to resume training from the most recent checkpoint). To get some intuition about how the alignments are learned, this blog post is a good place to start: https://distill.pub/2017/ctc/
+Now, we can train up a Tensorflow model that aligns windows of the audio signal with specific cahracters (e.g., "a", "o", etc.). This is relatively straightfoward, though to get a good model, it is advisable to monitor performance and possibly do additional training until the loss is acceptably low. (Just pass `resume=True` to `tf_model.train(...)` to resume training from the most recent checkpoint). To get some intuition about how the alignments are learned, this blog post is a good place to start: https://distill.pub/2017/ctc/
 
 ```python
 tf_checkpoints = './tf_model_checkpoints'
@@ -113,7 +113,7 @@ for arrays, text, speaker_id, _ in test_stream[:2]:
     print('')
 ```
 ## 4. Save parameters and build a reference Nengo model to run on-chip
-With a working, spiking implementation of a keyword spotter running in Nengo DL, we can move on to saving the network parameters to subsequently load into a reference Nengo model that can run on a chip such as Loihi. This model can be easily interfaced with a mic and an audio preprocessing module to build a proper demo, as illustrated in reference_demo_model.py in the /scripts directory.
+With a working, spiking implementation of a keyword spotter running in Nengo DL, we can move on to saving the network parameters to subsequently load into a reference Nengo model that can run on a chip such as Loihi. This model can be easily interfaced with a mic and an audio preprocessing module to build a proper demo, as illustrated in `reference_demo_model.py` in the /scripts directory.
 
 ```python
 # save and reload the parameters for each Nengo object
