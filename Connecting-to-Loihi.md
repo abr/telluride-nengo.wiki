@@ -29,10 +29,6 @@ Type the ip address into the file: 10.42.0.34 for Wolf Mountain or 10.42.0.100 f
 ```bash
 conda create --name loihi python=3.5.5
 ```
-
-
-
-
 3. You can then ssh into the board you have been assigned to, if desired.
 Wolf Mountain:
 ```bash
