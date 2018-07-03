@@ -33,11 +33,11 @@ conda create --name loihi python=3.5.5
 6. You can then ssh into the board you have been assigned to, if desired.
 Wolf Mountain:
 ```bash
-ssh 10.42.0.34
+ssh abr-user@10.42.0.34
 ```
 Nahuku (please use the other board while this is being set up):
 ```bash
-ssh abr-user@10.42.0.100???todo
+ssh ???todo
 ```
 password: neuromorphs
 
