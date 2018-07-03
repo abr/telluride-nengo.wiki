@@ -37,8 +37,9 @@ ssh 10.42.0.34
 ```
 Nahuku (please use the other board while this is being set up):
 ```bash
-ssh 10.42.0.100???todo
+ssh abr-user@10.42.0.100???todo
 ```
+password: neuromorphs
 
 7. From there you can monitor jobs on the chip by doing the following
 ```bash
