@@ -23,7 +23,7 @@ Save and close the file.
 mkdir ~/.nxsdconf
 pico ~/.nxsdconf/hostfile
 ```
-Type the ip address into the file: 10.42.0.34 for Wolf Mountain or 10.42.0.100 for Nahuku.
+Type the ip address into the file: 10.42.0.34 for Wolf Mountain or 10.42.0.100 for Nahuku, depending on which one you were assigned.
 
 4. Create a new conda environment with the following command:
 ```bash
