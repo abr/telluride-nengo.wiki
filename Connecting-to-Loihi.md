@@ -16,7 +16,7 @@ Then add this line at the end:
 ```bash
 export PATH=/opt/miniconda3/bin:$PATH
 ```
-Save and close the file.
+Save and close the file.  Now close that terminal and open a new one (or ssh back in).
 
 4. Add the ip address of the loihi to your hostfile. First edit the file:
 ```bash
