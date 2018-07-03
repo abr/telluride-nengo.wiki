@@ -25,12 +25,13 @@ pico ~/.nxsdconf/hostfile
 ```
 Type the ip address into the file: 10.42.0.34 for Wolf Mountain or 10.42.0.100 for Nahuku, depending on which one you were assigned.
 
-4. Create a new conda environment with the following command:
+5. Create a new conda environment with the following command:
 ```bash
 conda create --name loihi python=3.5.5
 ```
-3. You can then ssh into the board you have been assigned to, if desired.
-Wolf Mountain:
+
+6. You can then ssh into the board you have been assigned to, if desired.
+6olf Mountain:
 ```bash
 ssh loihi_mh
 ```
@@ -38,11 +39,12 @@ Nahuku (please use the other board while this is being set up):
 ```bash
 ssh 10.42.0.100???todo
 ```
-4. From there you can monitor jobs on the chip by doing the following
+
+7. From there you can monitor jobs on the chip by doing the following
 ```bash
 cd /abr-loihi/boot-shim-mh
 tail output.txt
 ```
 The `output.txt` file is logging the outputs from the chip, so you can see what it has done recently.
 
-5. At this point you want to open another terminal to the super host and follow the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi), and then start running models.
+8. At this point you want to open another terminal to the super host and follow the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi), and then start running models.
