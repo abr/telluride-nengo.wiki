@@ -18,7 +18,17 @@ export PATH=/opt/miniconda3/bin:$PATH
 ```
 Save and close the file.
 
-4. 
+4. Add the ip address of the loihi to your hostfile. First edit the file:
+```bash
+mkdir ~/.nxsdconf
+pico ~/.nxsdconf/hostfile
+```
+Type the ip address into the file: 10.42.0.34 for Wolf Mountain or 10.42.0.100 for Nahuku.
+
+4. Create a new conda environment with the following command:
+```bash
+conda create --name loihi python=3.5.5
+```
 
 
 
