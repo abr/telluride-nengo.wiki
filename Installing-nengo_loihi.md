@@ -22,6 +22,7 @@ NxSDK installation step at the end.
       mkdir -p ~/.ssh
       mv nengoloihi ~/.ssh/id_rsa
       mv nengoloihi.pub ~/.ssh/id_rsa.pub
+      chmod 600 id_rsa
       ```
 
    b. If you already have a `~/.ssh/id_rsa` file:
