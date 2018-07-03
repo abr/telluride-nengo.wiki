@@ -1,19 +1,26 @@
 If you're using an Intel provided Loihi, speak to them about connectivity. In that case you'll want
 to perform the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi) on the VM they provide.
 
-1. To connect to the ABR Loihi, talk to Chris or Terry to get an account.
+1. To connect to the ABR Loihi boards, talk to Chris or Terry to get an account.
 2. From your laptop, 
 ```bash
-ssh user-name@192.168.167.35
+ssh user-name@192.168.167.211
 ```
-3. You can then ssh into the loihi, if desired.
+You're now connected to the super host, which is interacting with two different Loihi setups, Nahuku and Wolf Mountain.
+3. You can then ssh into the board you want to use, if desired.
+Wolf Mountain:
 ```bash
 ssh 10.42.0.34
 ```
-4. From there you can monitor jobs on the chip by running
+Nahuku (please use the other board while this is being set up):
 ```bash
-sudo journalctl -f -u n2driverservice
+ssh 10.42.0.100
 ```
-See chris or terry for the sudo password.
+4. From there you can monitor jobs on the chip by doing the following
+```bash
+cd /abr-loihi/boot-shim-mh
+tail output.txt
+```
+The `output.txt` file is logging the outputs from the chip, so you can see what it has done recently.
 
-5. At this point you want to open another terminal to the super host and follow the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi), and then start running models!
+5. At this point you want to open another terminal to the super host and follow the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi), and then start running models.
