@@ -7,14 +7,14 @@ to perform the [installation instructions](https://github.com/abr/telluride-neng
 ssh user-name@192.168.167.211
 ```
 You're now connected to the super host, which is interacting with two different Loihi setups, Nahuku and Wolf Mountain.
-3. You can then ssh into the board you want to use, if desired.
+3. You can then ssh into the board you have been assigned to, if desired.
 Wolf Mountain:
 ```bash
-ssh 10.42.0.34
+ssh loihi_mh
 ```
 Nahuku (please use the other board while this is being set up):
 ```bash
-ssh 10.42.0.100
+ssh 10.42.0.100???todo
 ```
 4. From there you can monitor jobs on the chip by doing the following
 ```bash
