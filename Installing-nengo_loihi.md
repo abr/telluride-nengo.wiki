@@ -1,6 +1,7 @@
 If you will be connecting to a Loihi board, you will need to
 perform these steps on the superhost machine
-(the machine connected to the Loihi board).
+(the machine connected to the Loihi board). *Make sure you're connected
+and logged in to the super host before doing this*
 
 If you are just going to be running your model in simulation, you
 can perform these same steps on your local machine, and omit the
