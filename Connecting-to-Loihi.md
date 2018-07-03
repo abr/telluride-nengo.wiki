@@ -35,6 +35,8 @@ Wolf Mountain:
 ```bash
 ssh abr-user@10.42.0.34
 ```
+password: neuromorphs
+
 Nahuku (please use the other board while this is being set up):
 ```bash
 ssh ???todo
