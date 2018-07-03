@@ -2,8 +2,8 @@
 
 # Getting started
 
-1. [Installing Nengo Loihi](Installing-nengo_loihi)
-2. [Connecting to Loihi](Connecting-to-Loihi)
+1. [Connecting to Loihi](Connecting-to-Loihi)
+2. [Installing Nengo Loihi](Installing-nengo_loihi)
 3. [Running a model](Running-a-model)
 
 # Deep learning
