@@ -139,5 +139,5 @@ you will need to install `NxSDK`.
    cd ~
    mkdir .nxsdkconf
    cd .nxsdkconf
-   cat > hostfile << <LOIHI_IP_ADDRESS>
+   echo <LOIHI_IP_ADDRESS> >> hostfile
    ```
