@@ -63,7 +63,7 @@ with nengo_loihi.Simulator(net, precompute=True/False) as sim:
   This will generally be slower.
 
 # Troubleshooting
-## Restarting the `n2driverservice`
+## Restarting the `n2driverservice` daemon
 The daemon that runs the `n2driverservice` script can be restarted using the following command on the respective loihi boards:
 ```
 sudo systemctl restart n2driverservice
