@@ -48,17 +48,17 @@ NxSDK installation step at the end.
     a. If you are on the super host machine:
         Add conda to your path by editing your .bashrc. Start the editor using the following:
 
-        ```bash
-        pico ~/.bashrc
-        ```
+    ```bash
+    pico ~/.bashrc
+    ```
 
-        Then add this line at the end of the file:
+    Then add this line at the end of the file:
 
-        ```bash
-        export PATH=/opt/miniconda3/bin:$PATH
-        ```
+    ```bash
+    export PATH=/opt/miniconda3/bin:$PATH
+    ```
 
-        Save and close the file.  Now close that terminal and open a new one (or ssh back in).
+    Save and close the file.  Now close that terminal and open a new one (or ssh back in).
 
     b. If you are on your own machine, install it using [these instructions](https://conda.io/docs/user-guide/install/index.html).
 
