@@ -39,15 +39,14 @@ password: neuromorphs
 
 Nahuku (please use the other board while this is being set up):
 ```bash
-ssh ???todo
+ssh abr-user@10.42.0.100
 ```
 password: neuromorphs
 
 7. From there you can monitor jobs on the chip by doing the following
 ```bash
-cd /abr-loihi/boot-shim-mh
-tail output.txt
+sudo journalctl -f -u n2driverservice
 ```
-The `output.txt` file is logging the outputs from the chip, so you can see what it has done recently.
+This will let you see what the chip is doing (and if someone else is using it).
 
 8. At this point you want to open another terminal to the super host and follow the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi), and then start running models.
