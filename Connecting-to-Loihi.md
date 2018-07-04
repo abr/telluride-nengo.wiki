@@ -9,20 +9,6 @@ to perform the [installation instructions](https://github.com/abr/telluride-neng
     ```
     You're now connected to the super host (`192.168.167.211`), which is interacting with two different Loihi setups, Nahuku and Wolf Mountain.
 
-3. Add conda to your path by editing your .bashrc. Start the editor using the following:
-
-    ```bash
-    pico ~/.bashrc
-    ```
-
-    Then add this line at the end:
-
-    ```bash
-    export PATH=/opt/miniconda3/bin:$PATH
-    ```
-
-    Save and close the file.  Now close that terminal and open a new one (or ssh back in).
-
 4. Add the ip address of the loihi to your hostfile. First edit the file:
 
     ```bash
