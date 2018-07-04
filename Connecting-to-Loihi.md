@@ -7,7 +7,7 @@ to perform the [installation instructions](https://github.com/abr/telluride-neng
     ```bash
     ssh user-name@192.168.167.211
     ```
-    You're now connected to the super host, which is interacting with two different Loihi setups, Nahuku and Wolf Mountain.
+    You're now connected to the super host (`192.168.167.211`), which is interacting with two different Loihi setups, Nahuku and Wolf Mountain.
 
 3. Add conda to your path by editing your .bashrc. Start the editor using the following:
 
@@ -51,4 +51,4 @@ to perform the [installation instructions](https://github.com/abr/telluride-neng
     ```
     This will let you see what the chip is doing (and if someone else is using it).
 
-8. At this point you want to open another terminal to the super host and follow the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi), and then start running models.
+8. At this point you want to open another terminal to the super host (`192.168.167.211`) and follow the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi), and then start running models.
