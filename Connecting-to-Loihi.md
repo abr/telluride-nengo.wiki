@@ -13,10 +13,10 @@ to perform the [installation instructions](https://github.com/abr/telluride-neng
 
     ```bash
     mkdir ~/.nxsdconf
-    pico ~/.nxsdconf/hostfile
+    echo $IP_ADDRESS > ~/.nxsdconf/hostfile
     ```
     
-    Type the ip address into the file: `10.42.0.34` for Wolf Mountain or `10.42.0.100` for Nahuku, depending on which one you were assigned.
+    Where `$IP_ADDRESS` is `10.42.0.34` for Wolf Mountain or `10.42.0.100` for Nahuku, depending on which one you were assigned.
 
 6. You can then ssh into the board you have been assigned to, if desired.
     Wolf Mountain:
