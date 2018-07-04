@@ -150,12 +150,3 @@ you will need to install `NxSDK`.
    ```bash
    pip install -e .
    ```
-
-5. Set up the `.nxsdkconf/hostfile` file. This file contains the IP address of the Loihi board you want to connect to.
-
-   ```
-   cd ~
-   mkdir .nxsdkconf
-   cd .nxsdkconf
-   echo <LOIHI_IP_ADDRESS> > hostfile
-   ```
