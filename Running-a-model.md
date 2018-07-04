@@ -61,3 +61,10 @@ with nengo_loihi.Simulator(net, precompute=True/False) as sim:
   live interaction (e.g., you have a `nengo.Node` that is
   receiving input from the simulation and doing some processing, as in online learning).
   This will generally be slower.
+
+# Troubleshooting
+## Restarting the `n2driverservice`
+The daemon that runs the `n2driverservice` script can be restarted using the following command on the respective loihi boards:
+```
+sudo systemctl restart n2driverservice
+```
