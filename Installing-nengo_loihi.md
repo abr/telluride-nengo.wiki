@@ -43,8 +43,19 @@ NxSDK installation step at the end.
 
 ## Step 2: set up a `conda` environment
 
-1. If you don't already have conda installed,
-   [install it](https://conda.io/docs/user-guide/install/index.html).
+1. Add conda to your path by editing your .bashrc. Start the editor using the following:
+
+    ```bash
+    pico ~/.bashrc
+    ```
+
+    Then add this line at the end of the file:
+
+    ```bash
+    export PATH=/opt/miniconda3/bin:$PATH
+    ```
+
+    Save and close the file.  Now close that terminal and open a new one (or ssh back in).
 
 2. Create a new `conda` environment.
 
