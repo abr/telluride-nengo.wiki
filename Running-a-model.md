@@ -59,5 +59,5 @@ with nengo_loihi.Simulator(net, precompute=True/False) as sim:
   of your model.
 * Use `precompute=False` if your model _does_ require
   live interaction (e.g., you have a `nengo.Node` that is
-  receiving input from the simulation and doing some processing).
+  receiving input from the simulation and doing some processing, as in online learning).
   This will generally be slower.
