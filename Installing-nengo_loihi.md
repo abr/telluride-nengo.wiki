@@ -43,19 +43,24 @@ NxSDK installation step at the end.
 
 ## Step 2: set up a `conda` environment
 
-1. Add conda to your path by editing your .bashrc. Start the editor using the following:
+1. It is highly recommended to use a python virtual environment to run`nengo_loihi` models. The steps below will show you how to set up a virtual environment using the `conda` package.
 
-    ```bash
-    pico ~/.bashrc
-    ```
+    a. If you are on the super host machine:
+        Add conda to your path by editing your .bashrc. Start the editor using the following:
 
-    Then add this line at the end of the file:
+        ```bash
+        pico ~/.bashrc
+        ```
 
-    ```bash
-    export PATH=/opt/miniconda3/bin:$PATH
-    ```
+        Then add this line at the end of the file:
 
-    Save and close the file.  Now close that terminal and open a new one (or ssh back in).
+        ```bash
+        export PATH=/opt/miniconda3/bin:$PATH
+        ```
+
+        Save and close the file.  Now close that terminal and open a new one (or ssh back in).
+
+    b. If you are on your own machine, install it using [these instructions](https://conda.io/docs/user-guide/install/index.html).
 
 2. Create a new `conda` environment.
 
