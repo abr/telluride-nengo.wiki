@@ -43,13 +43,13 @@ Type the ip address into the file: `10.42.0.34` for Wolf Mountain or `10.42.0.10
     ```bash
     ssh abr-user@10.42.0.34
     ```
-    password: neuromorphs
+    password: `neuromorphs`
 
     Nahuku:
     ```bash
     ssh abr-user@10.42.0.100
     ```
-    password: neuromorphs
+    password: `neuromorphs`
 
 7. From there you can monitor jobs on the chip by doing the following
     ```bash
