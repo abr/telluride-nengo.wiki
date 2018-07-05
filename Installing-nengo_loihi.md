@@ -159,6 +159,7 @@ you will need to install `NxSDK`.
    cd ~
    cd .config/matplotlib
    ```
+   If it doesn't exist, create the folder.
 2. Add the matplotlib backend option to a `matplotlibrc` file in the `~/.config/matplotlib/` folder:
    ```bash
    echo "backend: Agg" >> matplotlibrc
