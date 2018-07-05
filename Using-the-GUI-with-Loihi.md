@@ -10,7 +10,12 @@ connected to the hardware.
 Make sure you've installed the GUI (be sure to `source activate loihi`)
 using:
 ```bash
-pip install nengo_gui
+cd ~
+git clone https://github.com/nengo/nengo_gui
+cd nengo_gui
+git checkout loihi
+pip install -e .
+cd ~
 ```
 
 In the example below, we'll start the GUI
