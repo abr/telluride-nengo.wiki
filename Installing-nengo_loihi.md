@@ -159,7 +159,7 @@ you will need to install `NxSDK`.
    cd ~
    cd .config/matplotlib
    ```
-   If it doesn't exist, create the folder.
+   If it doesn't exist, check that the `matplotlib` python package has been installed correctly in your python virtual environment, and if needed, create the `matplotlib` folder.
 2. Add the matplotlib backend option to a `matplotlibrc` file in the `~/.config/matplotlib/` folder:
    ```bash
    echo "backend: Agg" >> matplotlibrc
