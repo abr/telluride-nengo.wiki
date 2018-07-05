@@ -12,8 +12,8 @@ to perform the [installation instructions](https://github.com/abr/telluride-neng
 4. Add the ip address of the loihi to your hostfile. First edit the file:
 
     ```bash
-    mkdir ~/.nxsdconf
-    echo $IP_ADDRESS > ~/.nxsdconf/hostfile
+    mkdir ~/.nxsdkconf
+    echo $IP_ADDRESS > ~/.nxsdkconf/hostfile
     ```
     
     Where `$IP_ADDRESS` is `10.42.0.34` for Wolf Mountain or `10.42.0.100` for Nahuku, depending on which one you were assigned.
