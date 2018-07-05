@@ -17,7 +17,8 @@ to perform the [installation instructions](https://github.com/abr/telluride-neng
     ```bash
     10.42.0.1:/home/chris       /home/chris      nfs auto,nofail,noatime,nolock,intr,tcp,actimeo=1800 0 0
     ```
-   4. **On the Loihi board:** Reboot the board, and check that the NFS is properly mounted once the reboot is completed.
+   4. **On the Loihi board:** Reboot the board, and check that the NFS is properly mounted once the reboot is completed. If the NFS is not being properly mounted, try rebooting the board again, and if that fails, reboot the super host, and then reboot the board.
+
 2. From your laptop, 
 
     ```bash
