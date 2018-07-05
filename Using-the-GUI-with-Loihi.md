@@ -12,8 +12,9 @@ we'll start the GUI
 on the abr superhost, port 8888.
 
 Starting from your local machine, do:
-
+```bash
 ssh -L 8888:localhost:8888 <username>@192.168.167.211
+```
 This sets up the tunneland starts a session on super host.
 Once you're on super host:
 
