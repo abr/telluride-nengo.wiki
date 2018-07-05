@@ -143,7 +143,7 @@ you will need to install `NxSDK`.
    ```
 
    or paste the text above (excluding the first and last lines)
-   into an editor and save as `setup.py`.
+   into an editor and save as `setup.py` in the NxSDK folder.
 
 4. Install `nxsdk`
 
