@@ -153,7 +153,7 @@ you will need to install `NxSDK`.
    pip install -e .
    ```
 
-## Step 4: Configuring the Matplotlib plotting options
+## Step 4: Configuring the `matplotlib` plotting options
 1. Check that you have a folder called `matplotlib` in the `.config` folder in your home directory.
    ```bash
    cd ~
