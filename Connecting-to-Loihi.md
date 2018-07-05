@@ -2,16 +2,17 @@ If you're using an Intel provided Loihi, speak to them about connectivity. In th
 to perform the [installation instructions](https://github.com/abr/telluride-nengo/wiki/Installing-nengo_loihi) on the VM they provide.
 
 1. To connect to the ABR Loihi boards, talk to Chris or Terry to get an account.
-   For Chris / Terry: Once you have created the user account:
-   1. **On the super host:** Add the user's home directory to the NFS export list (`/etc/exports`). Copy and paste the previous lines and change the relevant portions of the entry. 
+   
+    For Chris / Terry - Once you have created the user account:
+    1. **On the super host:** Add the user's home directory to the NFS export list (`/etc/exports`). Copy and paste the previous lines and change the relevant portions of the entry. 
     An example line in the NFS export list is:
     ```bash
     /home/chris     10.42.0.34(rw,sync,no_root_squash,no_subtree_check)
     ```
-   2. **On the super host:** Restart the NFS kernel using
-   ```bash
-   sudo systemctl restart nfs-kernel-server
-   ```
+    2. **On the super host:** Restart the NFS kernel using
+    ```bash
+    sudo systemctl restart nfs-kernel-server
+    ```
    3. **On the Loihi board:** Add the NFS mount to the device's fstab (to load it when the board reboots). The fstab configuration is found in `/etc/fstab`, and an example line is:
     ```bash
     10.42.0.1:/home/chris       /home/chris      nfs auto,nofail,noatime,nolock,intr,tcp,actimeo=1800 0 0
