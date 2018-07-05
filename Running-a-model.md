@@ -1,3 +1,4 @@
+Be sure that you activate your environment before running models: `source activate loihi`.
 `nengo_loihi.Simulator` is how you run models in `nengo_loihi`.
 It works much the same as the regular `nengo.Simulator`
 (you can read more about that in the
@@ -10,13 +11,17 @@ for [installing](Installing-nengo_loihi) and
 [connecting to Loihi](connecting-to-loihi)).
 
 ``` python
-with nengo.Network() as net:
+import nengo
+import nengo_loihi
+
+model = nengo.Network()
+with model:
     stim = nengo.Node(0.5)
     ens = nengo.Ensemble(10, 1)
     nengo.Connection(stim, ens)
     p = nengo.Probe(ens)
 
-with nengo_loihi.Simulator(net) as sim:
+with nengo_loihi.Simulator(model) as sim:
     sim.run(1.0)
 ```
 
