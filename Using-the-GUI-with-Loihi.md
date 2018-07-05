@@ -7,9 +7,8 @@ you can set up an SSH tunnel
 to view the GUI locally despite not being
 connected to the hardware.
 
-In the example below,
-we'll start the GUI
-on the abr superhost, port 8888.
+In the example below, we'll start the GUI
+on the super host, port 8888.
 
 Starting from your local machine, do:
 ```bash
