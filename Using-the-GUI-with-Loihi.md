@@ -7,6 +7,12 @@ you can set up an SSH tunnel
 to view the GUI locally despite not being
 connected to the hardware.
 
+Make sure you've installed the GUI (be sure to `source activate loihi`)
+using:
+```bash
+pip install nengo_gui
+```
+
 In the example below, we'll start the GUI
 on the super host, port 8888.
 
