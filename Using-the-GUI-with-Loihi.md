@@ -1,0 +1,25 @@
+For the GUI to run models on Loihi,
+the server has to run on a machine connected
+to the hardware.
+If you're not physically connected to the hardware,
+or the hardware is connected to a virtual machine,
+you can set up an SSH tunnel
+to view the GUI locally despite not being
+connected to the hardware.
+
+In the example below,
+we'll start the GUI
+on the abr superhost, port 8888.
+
+Starting from your local machine, do:
+
+ssh -L 8888:localhost:8888 <username>@192.168.167.211
+This sets up the tunneland starts a session on super host.
+Once you're on super host:
+
+```bash
+source activate loihi
+nengo --port 8888 --no-browser --auto-shutdown 0 --backend nengo_loihi
+```
+The GUI server should start on the remote. You can now navigate to http://localhost:8888/
+and use the GUI normally.
