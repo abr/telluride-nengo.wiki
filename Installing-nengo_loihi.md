@@ -103,7 +103,7 @@ you will need to install `NxSDK`.
 1. Clone the latest version of the repo:
 
    ```bash
-   git clone /home/abruser/NxSDK.git
+   git clone /etc/NxSDK/.git
    cd NxSDK
    ```
 
