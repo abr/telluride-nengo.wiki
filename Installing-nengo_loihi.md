@@ -7,7 +7,7 @@ If you are just going to be running your model in simulation, you
 can perform these same steps on your local machine, and omit the
 NxSDK installation step at the end.
 
-## Step 1: clone the `nengo-loihi` repository
+## Step 1: Clone the `nengo-loihi` repository
 
 1. Ensure that you have `git`, `ssh`,
    and the `nengoloihi`/`nengoloihi.pub` SSH key pair.
@@ -41,7 +41,7 @@ NxSDK installation step at the end.
    If you've set up the SSH key correctly,
    `git` should not prompt you for a password.
 
-## Step 2: set up a `conda` environment
+## Step 2: Set up a `conda` environment
 
 1. It is highly recommended to use a python virtual environment to run`nengo_loihi` models. The steps below will show you how to set up a virtual environment using the `conda` package.
 
@@ -96,7 +96,7 @@ NxSDK installation step at the end.
 
    Make sure to include the `.` in the `pip` command above.
 
-## Step 3: install `NxSDK`
+## Step 3: Install `NxSDK`
 
 `NxSDK` is Intel's Python SDK for Loihi.
 If you want to run Nengo models of real Loihi hardware,
@@ -151,4 +151,15 @@ you will need to install `NxSDK`.
 
    ```bash
    pip install -e .
+   ```
+
+## Step 4: Configuring the Matplotlib plotting options
+1. Check that you have a folder called `matplotlib` in the `.config` folder in your home directory.
+   ```bash
+   cd ~
+   cd .config/matplotlib
+   ```
+2. Add the matplotlib backend option to a `matplotlibrc` file in the `~/.config/matplotlib/` folder:
+   ```bash
+   echo "backend: Agg" >> matplotlibrc
    ```
