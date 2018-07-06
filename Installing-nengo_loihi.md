@@ -111,7 +111,7 @@ you will need to install `NxSDK`.
    ```
 
 2. Check out the `0.5` tag,
-   which is the most recent release.
+   which is the most recent release. (Note: or 0.5.1 might be, please check)
 
    ```bash
    git checkout 0.5
