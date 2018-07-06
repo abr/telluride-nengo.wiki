@@ -100,17 +100,23 @@ NxSDK installation step at the end.
 
 `NxSDK` is Intel's Python SDK for Loihi.
 If you want to run Nengo models of real Loihi hardware,
-you will need to install `NxSDK`.
+you will need to install `NxSDK`.  If you're on Intel's server see 1.b.
 
-1. Clone the latest version of the repo:
+1a. Clone the latest version of the repo:
 
    ```bash
    cd ~
    git clone /etc/NxSDK/.git
    cd NxSDK
    ```
+1b. Clone when on Intel's servers
+   ```bash
+   cd ~
+   git clone /nfs/ncl/git/NxSDK.git 
+   cd NxSDK
+   ```
 
-2. Check out the `0.5` tag,
+2. <you can probably skip this> Check out the `0.5` tag,
    which is the most recent release. (Note: or 0.5.1 might be, please check)
 
    ```bash
@@ -118,7 +124,7 @@ you will need to install `NxSDK`.
    ```
 
 3. Add a `setup.py` file.
-   You can run:
+   You can paste this at your command prompt:
 
    ```bash
    cat > setup.py << 'EOL'
