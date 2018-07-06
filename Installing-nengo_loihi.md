@@ -60,7 +60,7 @@ NxSDK installation step at the end.
 
     Save and close the file.  Now close that terminal and open a new one (or ssh back in).
 
-    b. If you are on your own machine, install it using [these instructions](https://conda.io/docs/user-guide/install/index.html).
+    b. If you are on your own machine or Intel's servers, install it using [these instructions](https://conda.io/docs/user-guide/install/index.html).
 
 2. Create a new `conda` environment.
 
