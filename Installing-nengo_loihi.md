@@ -105,6 +105,7 @@ you will need to install `NxSDK`.
 1. Clone the latest version of the repo:
 
    ```bash
+   cd ~
    git clone /etc/NxSDK/.git
    cd NxSDK
    ```
