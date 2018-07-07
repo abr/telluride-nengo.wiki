@@ -33,4 +33,4 @@ source activate loihi
 nengo --port 8888 --no-browser --auto-shutdown 0 --backend nengo_loihi
 ```
 The GUI server should start on the remote. You can copy and paste the provided URL into your local machine web browser 
-and use the GUI normally. 
+and use the GUI normally. You may need to switch to a specific branch, please check with Chris or Terry.
