@@ -18,8 +18,14 @@ pip install -e .
 cd ~
 ```
 
+Assuming you've already installed the nengo_loihi backend, you need to:
+```bash
+cd ~/nengo_loihi
+git checkout gui-integration
+```
+
 In the example below, we'll start the GUI
-on the super host, port 8888.
+on the super host, port 8888. If the port is being used you can try a different one nearby.
 
 Starting from your local machine, do:
 ```bash
@@ -33,4 +39,4 @@ source activate loihi
 nengo --port 8888 --no-browser --auto-shutdown 0 --backend nengo_loihi
 ```
 The GUI server should start on the remote. You can copy and paste the provided URL into your local machine web browser 
-and use the GUI normally. You may need to switch to a specific branch, please check with Chris or Terry.
+and use the GUI normally.
