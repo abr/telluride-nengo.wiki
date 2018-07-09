@@ -32,7 +32,7 @@ NxSDK installation step at the end.
       ssh-add nengoloihi
       ssh-add -l # The nengo-loihi key should be listed
       ```
-3. Clone the repository:
+3a. Clone the repository. (If you're on intel's cloud, see 3b):
 
    ```bash
    git clone ssh://git@gl.appliedbrainresearch.com:36563/abr/nengo-loihi.git
@@ -41,6 +41,13 @@ NxSDK installation step at the end.
    If you've set up the SSH key correctly,
    `git` should not prompt you for a password.
 
+3b. If you're on Intel's cloud, you have to make a local clone (i.e. on your machine). Follow
+the instructions above on your computer (instead of on a superhost).
+
+Then you can rsync it to the cloud account from the parent folder of nengo-loihi: 
+```bash
+rsync nengo-loihi username@ncl-telluride.research.intel-research.net:~ -r
+```
 ## Step 2: Set up a `conda` environment
 
 1. It is highly recommended to use a python virtual environment to run`nengo_loihi` models. The steps below will show you how to set up a virtual environment using the `conda` package.
