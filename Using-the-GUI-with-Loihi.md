@@ -6,7 +6,7 @@ or the hardware is connected to a virtual machine,
 you can set up an SSH tunnel
 to view the GUI locally despite not being
 connected to the hardware.  Please ensure you have the latest
-commit on the master branch of `nengo-loihi`
+commit on the master branch of `nengo-loihi`.
 
 Make sure you've installed the GUI (be sure to `source activate loihi`)
 using:
@@ -43,7 +43,9 @@ The GUI server should start on the remote. You can copy and paste the provided U
 and use the GUI normally.
 
 If you're running on the Intel cloud, please ensure you have the latest
-commit on the master branch of `nengo-loihi`.  You then need to install a library:
+commit on the master branch of `nengo-loihi`.  
+To do that, update your local repo and rsync again (see [here](Installing-nengo_loihi) for more info). 
+You then need to install a library:
 ```bash
 sudo apt install libc6-dev-i386
 ```
