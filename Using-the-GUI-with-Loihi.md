@@ -43,12 +43,13 @@ The GUI server should start on the remote. You can copy and paste the provided U
 and use the GUI normally.
 
 If you're running on the Intel cloud, please ensure you have the latest
-commit on the master branch of `nengo-loihi`.  You then need to execute:
-```bash
-SLURM=1 nengo --port 8888 --no-browser --auto-shutdown 0 --backend nengo_loihi
-```
-As well, you need to install a library:
+commit on the master branch of `nengo-loihi`.  You then need to install a library:
 ```bash
 sudo apt install libc6-dev-i386
 ```
+Finally, you can execute:
+```bash
+SLURM=1 nengo --port 8888 --no-browser --auto-shutdown 0 --backend nengo_loihi
+```
+Then go to your local machine and open a browser using the provided URL after the above command runs.
 
