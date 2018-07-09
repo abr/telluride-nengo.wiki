@@ -53,5 +53,7 @@ Finally, you can execute:
 ```bash
 SLURM=1 nengo --port 8888 --no-browser --auto-shutdown 0 --backend nengo_loihi
 ```
-Then go to your local machine and open a browser using the provided URL after the above command runs.
+Then go to your local machine and open a browser using the provided URL after the above command runs. Note that 
+the loihi will only be used for 1.0s of simulated time by default before it exits. If you want more time, you can
+use `max_loihi_time` in your script. (e.g. `max_loihi_time = 2.0` will run for 2.0 simulated seconds, i.e., 2000 Loihi time steps).
 
